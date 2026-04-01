@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RPG Managerial - Dashboard</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="theme-ice">
+    <div class="container">
+        <header>
+            <div class="profile-header">
+                <div class="avatar" id="user-avatar">?</div>
+                <div class="user-info">
+                    <h1 id="pseudonym">Caricamento...</h1>
+                    <p class="subtitle">Livello <span id="level">1</span></p>
+                </div>
+            </div>
+            <div class="xp-bar-container">
+                <div class="xp-label">XP: <span id="xp-current">0</span> / <span id="xp-next">100</span></div>
+                <div class="xp-bar">
+                    <div class="xp-progress" id="xp-progress" style="width: 0%"></div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="stats-grid">
+                <div class="stat-card">
+                    <span class="stat-icon">💰</span>
+                    <span class="stat-value" id="credits">0</span>
+                    <span class="stat-label">Crediti</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-icon">🏆</span>
+                    <span class="stat-value" id="tasks-done">0</span>
+                    <span class="stat-label">Task</span>
+                </div>
+            </section>
+
+            <section class="curriculum-section">
+                <h2>📜 Il Tuo Curriculum</h2>
+                <div class="history-list" id="history-list">
+                    <!-- History items will be injected here -->
+                    <p class="empty-msg">Nessuna attività registrata.</p>
+                </div>
+            </section>
+        </main>
+
+        <footer class="theme-selector">
+            <button onclick="changeTheme('theme-ice')">❄️ Ice</button>
+            <button onclick="changeTheme('theme-fire')">🔥 Fire</button>
+            <button onclick="changeTheme('theme-cyber')">⚡ Cyber</button>
+            <button onclick="changeTheme('theme-nature')">🌿 Nature</button>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
